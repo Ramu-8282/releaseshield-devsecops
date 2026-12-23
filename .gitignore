@@ -1,0 +1,46 @@
+# Maven build artifacts
+target/
+*.war
+*.jar
+*.class
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+credentials.json
+secrets/
+
+# SSH credentials
+.ssh/
+id_rsa
+id_ed25519
+
+# Terraform sensitive files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+
+# Nexus database backups
+nexus-data/
+nexus-backup/
+*.mv.db
+*.trace.db
+
+# Logs
+*.log
+logs/
+
+# IDE configuration
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
