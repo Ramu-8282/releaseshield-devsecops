@@ -144,3 +144,10 @@ This is a hands-on learning and portfolio project. Production readiness has not 
 
 - [Jenkins Pipeline](Jenkinsfile)
 - [Troubleshooting and Root Cause Analysis](docs/TROUBLESHOOTING.md)
+
+## Architecture Diagram
+
+Explore the complete infrastructure design, CI/CD
+workflow, network communication and security gates.
+
+[View ReleaseShield Architecture](architecture/ARCHITECTURE.md)
