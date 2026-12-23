@@ -139,3 +139,8 @@ My contribution focuses on infrastructure configuration, pipeline implementation
 ## 11. Disclaimer
 
 This is a hands-on learning and portfolio project. Production readiness has not been established. Legacy application dependencies, container vulnerabilities, credential management and deployment reliability require further validation.
+
+## Project Documentation
+
+- [Jenkins Pipeline](Jenkinsfile)
+- [Troubleshooting and Root Cause Analysis](docs/TROUBLESHOOTING.md)
